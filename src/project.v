@@ -217,7 +217,7 @@ endmodule
 // ============================================================================
 // 8. MÓDULO PRINCIPAL TINY TAPEOUT: tt_um_alu_top
 // ============================================================================
-module tt_um_alu_top (
+module tt_um_piriangel662_alu_top (
     input  wire [7:0] ui_in,    // Entradas dedicadas (A = ui_in[3:0], B = ui_in[7:4])
     output wire [7:0] uo_out,   // Salidas dedicadas (Resultado Y[7:0])
     input  wire [7:0] uio_in,   // Entradas bidireccionales (Selectores: M, S[1:0])
