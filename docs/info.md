@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Se diseño esta ALU combinacional de 4 bits estructurada para integrarse con la interfaz estándar de Tiny Tapeout. El diseño está construido de forma modular y estructural en Verilog, partiendo de celdas lógicas básicas, hasta un multiplexor de 8 canales por 8 bits que selecciona la operación activa mediante las señales de control M y S[1:0].
+Se diseño esta ALU combinacional de 4 bits estructurada para integrarse con la interfaz estándar de Tiny Tapeout. El diseño está construido de forma modular y estructural en Verilog, partiendo de celdas lógicas básicas, hasta un multiplexor de 8 canales por 8 bits que selecciona la operación activa mediante las señales de control M y S[1:0]. Puede utilizar 4 operaciones aritmeticas, siendo esta la suma, resta, multiplicacion y division, asi como tambien usar las operaciones logicas AND, OR, NAND Y NOR.
 
 ## How to test
 
