@@ -9,12 +9,16 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Se diseño esta ALU combinacional de 4 bits estructurada para integrarse con la interfaz estándar de Tiny Tapeout. El diseño está construido de forma modular y estructural en Verilog, partiendo de celdas lógicas básicas, hasta un multiplexor de 8 canales por 8 bits que selecciona la operación activa mediante las señales de control M y S[1:0].
 
 ## How to test
 
-Explain how to use your project
+Sintetizo e implemento tt_um_alu_top en mi tarjeta de desarrollo o placa portadora de Tiny Tapeout asignando ui_in, uo_out, uio_in y uio_out a los pines correspondientes.
+
+Configuro A y B en ui_in[7:0] y selecciono M y S[1:0] en uio_in[2:0].
+
+Observo el resultado de 8 bits en uo_out[7:0] y las banderas (cout_sum, bout_sub, err_div) en uio_out[5:3].
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Para utilizar esta ALU se pueden utilizar FPGA basicas, displays de 7 segmentos, ESP32, ARDUINO, etc.
